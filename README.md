@@ -7,7 +7,7 @@ A computer engineering student from MFU(Mae Fah Luang University)
 I like a coding so much so I would like to prepare github for future maybe I can use github like a resume for internship or find some work
 
 * 🌍  I'm based in Suratthani, Thailand
-* ✉️  You can contact me at [comza962@gmail.com](mailto:comza962@gmail.com)
+* ✉️  You can contact me at [comza962@gmail.com](mailto:comza962@gmail.com) or [6631501071@lamduan.mfu.ac.th](mailto:6631501071@lamduan.mfu.ac.t)
 * 🧠  I'm currently learning A vue.js, tailwind css, node.js
 
 <p align="left">
